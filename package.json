@@ -1,0 +1,35 @@
+{
+  "name": "despliegue01",
+  "version": "1.0.0",
+  "description": "Laboratorio S8 - Despliegue de backend Node.js con Express y JWT en Render",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TonnyNamoc/Laboratorio-S8-PMD-.git"
+  },
+  "author": "Tonny Alexander Namoc Julca <tonny.namoc@tecsup.edu.pe>",
+  "license": "MIT",
+  "keywords": [
+    "nodejs",
+    "express",
+    "jwt",
+    "render",
+    "tecsup"
+  ],
+  "bugs": {
+    "url": "https://github.com/TonnyNamoc/Laboratorio-S8-PMD-/issues"
+  },
+  "homepage": "https://github.com/TonnyNamoc/Laboratorio-S8-PMD-#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "dotenv": "^16.6.1",
+    "nodemon": "^3.1.10"
+  }
+}
